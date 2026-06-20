@@ -6,7 +6,7 @@
   "typings": "dist/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "git@github.com:ZEISS/typescript-plugin-inner-jsx.git"
+    "url": "git+https://github.com/ZEISS/typescript-plugin-inner-jsx.git"
   },
   "scripts": {
     "moveWithInner": "cp -r ./dist/withInner . && rm -rf ./dist/withInner",
